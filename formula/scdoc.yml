@@ -1,0 +1,5 @@
+summary: A small man page generator
+webpage: https://sr.ht/~sircmpwn/scdoc/
+version: 1.11.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.8-amd64/releases/download/2026.12.24/scdoc-1.11.4-openbsd-7.8-amd64.release.tar.xz
+bin-sha: 4924a73c26e78cea201448a254303032b26cbddf955dc93111d7d288395cf041

@@ -1,0 +1,5 @@
+summary: A free and open source distributed version control system with speed and efficiency
+webpage: https://git-scm.com/
+version: 2.55.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.8-amd64/releases/download/2026.12.24/git-2.55.0-openbsd-7.8-amd64.release.tar.xz
+bin-sha: 34f5d5acb3b650637048fadb56a1cee24946c1df5a113559a8a3ad8637f8144d

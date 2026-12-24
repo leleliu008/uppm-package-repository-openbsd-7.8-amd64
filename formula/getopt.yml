@@ -1,0 +1,5 @@
+summary: A command-line option parsing utility
+webpage: https://github.com/util-linux/util-linux
+version: 2.42.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.8-amd64/releases/download/2026.12.24/getopt-2.42.4-openbsd-7.8-amd64.release.tar.xz
+bin-sha: e587605560762547f61104c7e13d7927edaab5fcca093446c8e315d7f7c374a4

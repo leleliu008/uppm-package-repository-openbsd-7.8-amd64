@@ -1,0 +1,5 @@
+summary: A lightweight and portable command-line YAML processor
+webpage: https://mikefarah.gitbook.io/yq
+version: 4.53.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.8-amd64/releases/download/2026.12.24/yq-4.53.3-openbsd-7.8-amd64.release.tar.xz
+bin-sha: 757777a08c987eb91ed24f735eb2f8a4da74f0aaafdc79ab77f98f8335dd39af
