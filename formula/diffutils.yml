@@ -1,5 +1,5 @@
 summary: A package of several programs related to finding differences between files
 webpage: https://www.gnu.org/software/diffutils
 version: 3.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.8-amd64/releases/download/2026.12.24/diffutils-3.12-openbsd-7.8-amd64.release.tar.xz
-bin-sha: 4b020b86b587f7a6ec0e8f9dd4d7c565a6165e17f1cce70c5c52269ff36f9a92
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.8-amd64/releases/download/2026.12.25/diffutils-3.12-openbsd-7.8-amd64.release.tar.xz
+bin-sha: 4609a2e2800cf412def5aea4da2c7f759e9740a0d3dac81d22ef3a97f0ad5613

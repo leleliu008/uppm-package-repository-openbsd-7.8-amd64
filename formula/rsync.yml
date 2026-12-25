@@ -1,5 +1,5 @@
 summary: A command-line tool for synchronizing files
 webpage: https://rsync.samba.org/
 version: 3.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.8-amd64/releases/download/2026.12.24/rsync-3.5.2-openbsd-7.8-amd64.release.tar.xz
-bin-sha: f02e1edd5879ddc5faf07a0649792008d465959bcdd3af42dcc87a14e1c290f7
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.8-amd64/releases/download/2026.12.25/rsync-3.5.2-openbsd-7.8-amd64.release.tar.xz
+bin-sha: 82d08975fd639c84d5cfa1c897dd4d0852f279dfdfce212040f83e5f2265e5bb
